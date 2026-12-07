@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/trust-chain-mcp -->
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/trust-chain-mcp.html)
 
 # Trust Chain MCP
 
@@ -13,7 +12,6 @@ mcp-name: io.github.CSOAI-ORG/trust-chain-mcp
 # Trust Chain
 
 [![PyPI](https://img.shields.io/pypi/v/trust-chain-mcp)](https://pypi.org/project/trust-chain-mcp/) [![Python](https://img.shields.io/pypi/pyversions/trust-chain-mcp)](https://pypi.org/project/trust-chain-mcp/)
-
 
 > By [MEOK AI Labs](https://meok.ai) — Trust chain and attestation management by MEOK AI Labs.
 
@@ -68,7 +66,6 @@ npx -y @smithery/cli@latest install trust-chain-mcp --client claude
 - **MEOK.ai is a shelf / frontend**, not a second Council. Printers and agents must read the live GSPC endpoint — never invent scores, never wrangler a stamp.
 - Prefer honest **UNCHECKABLE** over a fake stamp. This package does **not** certify EU AI Act compliance.
 
-
 ## How MEOK charges
 
 MEOK has no subscriptions and no tiers. You pay per job, and only when the agreed artifact has been delivered to you. There is no public price list. See <https://meok.ai/pricing>.
@@ -115,11 +112,8 @@ Build something that touches users? You need compliance. MEOK ships 38 governanc
 npx meok-setup --pack governance
 ```
 
-
 → Full catalogue: [councilof.ai](https://councilof.ai)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
-
-
 
 ## Configuration
 
