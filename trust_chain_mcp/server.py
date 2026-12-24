@@ -4,8 +4,8 @@ import urllib.error as _meter_urlerr
 """
 Trust chain management, attestation, and verification — MEOK AI Labs."""
 import sys, os
-from auth_middleware import check_access
-from persistence import ServerStore
+from .auth_middleware import check_access
+from .persistence import ServerStore
 
 import json
 import hashlib
